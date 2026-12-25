@@ -3,8 +3,8 @@
 
 > [!IMPORTANT]
 > **🔒 本仓已归档（只读）** · `Markdown` · 最后推送 2026-12-02 · 1 次提交 · **地基线 · TOE-SYLVA**
-> 内容保留作历史追溯；最新有效版本见 [garden-registry](https://github.com/yimeng2026/garden-registry)。
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> 内容保留作历史追溯；最新有效版本见 [garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)。
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 从 `TOE-SYLVA/framework/` 拆出的 **CNF / 质空论思辨理论 corpus**：量子引力、GUT、SUSY、额外维、暗部门、
 以及"CNF 应用于意识/气候/金融/心理/社会/神经/地质/化学…"等跨域类比系列。
@@ -17,9 +17,9 @@
 ## 状态
 仓库已建，内容待从 TOE-SYLVA 用 `git filter-repo` 抽取（保留历史，非破坏源仓）：
 ```
-git clone https://github.com/yimeng2026/TOE-SYLVA src && cd src
+git clone https://github.com/YIMENGLAOSHI/TOE-SYLVA src && cd src
 git filter-repo --subdirectory-filter framework
-git remote add origin https://github.com/yimeng2026/sylva-cnf-theory && git push --all main
+git remote add origin https://github.com/YIMENGLAOSHI/sylva-cnf-theory && git push --all main
 ```
 
 ## 仓库档案
